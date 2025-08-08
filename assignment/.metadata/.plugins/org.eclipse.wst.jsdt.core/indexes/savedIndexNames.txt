@@ -1,0 +1,2 @@
+INDEX VERSION 1.4+D:\vss\jaava\eclipse\day3\assignment\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
+1066816525.index
